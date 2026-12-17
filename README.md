@@ -15,7 +15,7 @@ share back with us for a cost-remediation proposal.
 # 1. 安装
 git clone https://github.com/tanbopiao/cost-runaway-diagnostic.git && cd cost-runaway-diagnostic
 
-# 3. 验证（从源码克隆本仓后）
+# 2. 验证（从源码克隆本仓后）
 # 见 README 快速开始
 ```
 
